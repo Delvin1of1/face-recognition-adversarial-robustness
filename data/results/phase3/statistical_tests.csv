@@ -1,0 +1,5 @@
+Comparison,Test,Statistic,p_value,Cohens_d,Significant,Interpretation
+Same: Clean vs Adversarial,Wilcoxon (one-sided),1275.0,8.881784197001252e-16,3.7837327706548414,Yes,Attack significantly reduces same-person similarity
+Same: Defended vs Adversarial,Wilcoxon (one-sided),1128.0,1.6283567738639704e-07,0.22716846284131867,Yes,Defense recovers same-person similarity
+Diff: Adversarial vs Clean,Wilcoxon (one-sided),1275.0,8.881784197001252e-16,3.2825409947482522,Yes,Attack significantly increases different-person similarity
+Diff: Adversarial vs Defended,Wilcoxon (one-sided),630.0,0.5305038913444085,-0.03650400697382664,No,Defense reduces false different-person similarity

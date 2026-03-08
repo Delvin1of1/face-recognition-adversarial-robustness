@@ -1,0 +1,36 @@
+# Virtual environment
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# pytest
+.pytest_cache/
+
+# Data (large files — download via notebooks)
+data/lfw_home/
+
+# OS
+nul
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/
+
+# Trained model weights (reproducible via Phase 2 notebook)
+models/*.pth
+
+# Docs (not for public repo)
+docs/

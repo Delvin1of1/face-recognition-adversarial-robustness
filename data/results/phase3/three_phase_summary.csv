@@ -1,0 +1,6 @@
+Phase,Dataset,Key Metric,Threshold,AUC
+Phase 0: Baseline,400 pairs (200+200),97.5% Accuracy,0.4800,0.9945
+Phase 1: Corrected Baseline,100 pairs (50+50),98.0% Accuracy,0.4191,0.9992
+Phase 1: FGSM Attack,7 epsilon values (0.0-0.2),87% Peak ASR at ε=0.10,0.4191,N/A
+Phase 2: Denoiser Training,320+80 samples,"928,739 parameters",Val Loss: 0.002213,N/A
+Phase 2: Defense Evaluation,7 epsilon values (0.0-0.2),37pp Max ASR Reduction at ε=0.03,0.4191,N/A

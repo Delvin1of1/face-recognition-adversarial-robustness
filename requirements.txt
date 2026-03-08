@@ -1,0 +1,33 @@
+# UBRise Facial Recognition Adversarial Research
+# Python Dependencies
+#
+# NOTE: torch and torchvision are NOT listed here.
+# Install them first with the CPU index URL (see README.md step 3).
+
+# Facial Recognition
+facenet-pytorch>=2.5.3
+
+# Image Processing
+Pillow>=9.5.0
+opencv-python>=4.7.0
+
+# Data Science & Visualization
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Metrics & Evaluation
+scikit-learn>=1.2.0
+scipy>=1.10.0
+
+# Jupyter
+jupyter>=1.0.0
+notebook>=6.5.0
+ipywidgets>=8.0.0
+
+# Testing
+pytest>=7.0.0
+
+# Utilities
+tqdm>=4.65.0

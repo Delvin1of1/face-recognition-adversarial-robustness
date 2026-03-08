@@ -1,0 +1,2 @@
+num_pairs,baseline_accuracy,same_person_accuracy,diff_person_accuracy,auc,optimal_threshold,same_person_sim_mean,same_person_sim_std,diff_person_sim_mean,diff_person_sim_std
+400,0.975,0.95,1.0,0.994475,0.47995656728744507,0.73134905,0.14387673,0.030305631,0.15674427

@@ -1,0 +1,15 @@
+Metric,Value
+Accuracy - Clean,98.0%
+Accuracy - Adversarial,11.0%
+Accuracy - Defended,15.0%
+ASR (No Defense),87.0%
+ASR (With Defense),83.0%
+ASR Reduction,4.0pp
+Accuracy Drop (Attack),87.0pp
+Accuracy Recovery (Defense),4.0pp
+Same-Person Sim (Clean),0.7542 ± 0.1227
+Same-Person Sim (Adversarial),0.0915 ± 0.2123
+Same-Person Sim (Defended),0.1408 ± 0.2172
+Diff-Person Sim (Clean),0.0325 ± 0.1536
+Diff-Person Sim (Adversarial),0.5373 ± 0.1509
+Diff-Person Sim (Defended),0.5428 ± 0.1471

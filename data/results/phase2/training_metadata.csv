@@ -1,0 +1,2 @@
+architecture,parameters,train_epsilons,defense_sigma,num_epochs_trained,best_val_loss,final_train_loss,training_samples,validation_samples,optimizer,initial_lr,batch_size,early_stopping_patience
+UNet (LightweightDenoiser),928739,"[0.01, 0.03, 0.05, 0.1]",0.1,27,0.0022133229416795076,0.0050694966412265785,320,80,Adam,0.001,4,5
