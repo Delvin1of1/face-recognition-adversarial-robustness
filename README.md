@@ -91,13 +91,6 @@ jupyter notebook
 3. Run all cells to verify installation
 4. Proceed through phases sequentially
 
-## Timeline
-
-- **Week 1 (Feb 7-13):** Phase 0 - Setup & Baseline
-- **Weeks 2-3 (Feb 14-27):** Phase 1 - FGSM Attacks
-- **Weeks 4-5 (Feb 28 - Mar 13):** Phase 2 - Defenses
-- **Week 6 (Mar 14-20):** Phase 3 - Analysis
-- **Week 7+ (Mar 21-30):** Phase 4 - Documentation & Presentation
 
 ## Key Technologies
 
@@ -122,5 +115,3 @@ jupyter notebook
 ## License
 
 Academic use only - UBRise Research Project
-
-## Contact
